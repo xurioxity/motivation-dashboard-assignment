@@ -1,38 +1,113 @@
-.App {
-  text-align: center;
+body{
+  margin:0;
+  font-family: Arial;
+  background:#f4f6f8;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.container{
+  text-align:center;
+  padding:40px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.quoteBox{
+  background:white;
+  padding:20px;
+  margin:20px auto;
+  width:60%;
+  border-radius:10px;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+.quote{
+  font-size:20px;
+  font-weight:bold;
 }
 
-.App-link {
-  color: #61dafb;
+.author{
+  color:gray;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+button{
+  padding:10px 20px;
+  margin:10px;
+  border:none;
+  border-radius:5px;
+  background:#007bff;
+  color:white;
+  cursor:pointer;
+}
+
+button:hover{
+  background:#0056b3;
+}
+body{
+  margin:0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(135deg, #74ebd5, #acb6e5);
+  min-height:100vh;
+}
+
+.container{
+  text-align:center;
+  padding:40px;
+}
+
+h1{
+  color:#333;
+  margin-bottom:30px;
+}
+
+.quoteBox{
+  background:white;
+  padding:30px;
+  margin:20px auto;
+  width:60%;
+  border-radius:12px;
+  box-shadow:0 6px 20px rgba(0,0,0,0.15);
+}
+
+.quote{
+  font-size:22px;
+  font-weight:600;
+  color:#222;
+}
+
+.author{
+  margin-top:15px;
+  color:#666;
+  font-style:italic;
+}
+
+button{
+  padding:12px 24px;
+  margin:10px;
+  border:none;
+  border-radius:8px;
+  background:#4a6cf7;
+  color:white;
+  font-size:16px;
+  cursor:pointer;
+  transition:0.2s;
+}
+
+button:hover{
+  background:#324ed8;
+  transform:scale(1.05);
+}
+
+h3{
+  margin-top:30px;
+}
+
+.likedList{
+  background:white;
+  padding:20px;
+  margin:30px auto;
+  width:60%;
+  border-radius:12px;
+  box-shadow:0 4px 12px rgba(0,0,0,0.1);
+}
+
+.likedList p{
+  padding:8px;
+  border-bottom:1px solid #eee;
 }
