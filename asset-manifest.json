@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/motivation-dashboard-assignment/static/css/main.0c05a4c3.css",
+    "main.js": "/motivation-dashboard-assignment/static/js/main.c957155c.js",
+    "static/js/453.c84b01b7.chunk.js": "/motivation-dashboard-assignment/static/js/453.c84b01b7.chunk.js",
+    "index.html": "/motivation-dashboard-assignment/index.html",
+    "main.0c05a4c3.css.map": "/motivation-dashboard-assignment/static/css/main.0c05a4c3.css.map",
+    "main.c957155c.js.map": "/motivation-dashboard-assignment/static/js/main.c957155c.js.map",
+    "453.c84b01b7.chunk.js.map": "/motivation-dashboard-assignment/static/js/453.c84b01b7.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0c05a4c3.css",
+    "static/js/main.c957155c.js"
+  ]
+}
